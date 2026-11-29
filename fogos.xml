@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <!-- Sumber GitHub -->
+    <remote name="gh-cobra" fetch="https://github.com/cobra-anxiety" />
+    <remote name="themuppets" fetch="https://github.com/TheMuppets" />
+
+    <!-- Device Tree & Common Tree (Milik Anda) -->
+    <project name="android_device_motorola_fogos" path="device/motorola/fogos" remote="gh-cobra" revision="lineage-24.0" />
+    <project name="android_device_motorola_sm6375-common" path="device/motorola/sm6375-common" remote="gh-cobra" revision="lineage-24.0" />
+
+    <!-- Kernel Tree (Milik Anda) -->
+    <project name="kernel_motorola_sm6375-6.1" path="kernel/motorola/sm6375" remote="gh-cobra" revision="lineage-24.0" />
+
+    <!-- Vendor Blobs Driver (TheMuppets) -->
+    <project name="proprietary_vendor_motorola_fogos" path="vendor/motorola/fogos" remote="themuppets" revision="lineage-24.0" />
+    <project name="proprietary_vendor_motorola_sm6375-common" path="vendor/motorola/sm6375-common" remote="themuppets" revision="lineage-24.0" />
+</manifest>
