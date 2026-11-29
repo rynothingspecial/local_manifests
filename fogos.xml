@@ -1,17 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <!-- Sumber GitHub -->
-    <remote name="gh-cobra" fetch="https://github.com/rynothingspecial" />
+    <!-- ============================================== -->
+    <!--  Custom ROM Manifest for Moto G34 / G45 5G     -->
+    <!--  Device Codename: fogos                        -->
+    <!--  Maintainer: rynothingspecial                  -->
+    <!-- ============================================== -->
+
+    <!-- Daftar Remote Sumber -->
+    <remote name="rynothingspecial" fetch="https://github.com/rynothingspecial" />
+    <remote name="lineage" fetch="https://github.com/LineageOS" />
+    <remote name="sedona" fetch="https://github.com/Motorola-Sedona61" />
     <remote name="themuppets" fetch="https://github.com/TheMuppets" />
 
-    <!-- Device Tree & Common Tree (Milik Anda) -->
-    <project name="android_device_motorola_fogos" path="device/motorola/fogos" remote="gh-cobra" revision="lineage-24.0" />
-    <project name="android_device_motorola_sm6375-common" path="device/motorola/sm6375-common" remote="gh-cobra" revision="lineage-24.0" />
+    <!-- 1. Device Tree Utama (Akun Anda - Membawa Nama Maintainer Anda) -->
+    <project name="android_device_motorola_fogos" path="device/motorola/fogos" remote="rynothingspecial" revision="lineage-24.0" />
 
-    <!-- Kernel Tree (Milik Anda) -->
-    <project name="kernel_motorola_sm6375-6.1" path="kernel/motorola/sm6375" remote="gh-cobra" revision="lineage-24.0" />
+    <!-- 2. Common Platform Tree (LineageOS) -->
+    <project name="android_device_motorola_sm6375-common" path="device/motorola/sm6375-common" remote="lineage" revision="lineage-24.0" />
 
-    <!-- Vendor Blobs Driver (TheMuppets) -->
+    <!-- 3. Kernel Source (Motorola-Sedona61) -->
+    <project name="kernel_motorola_sm6375-6.1" path="kernel/motorola/sm6375" remote="sedona" revision="lineage-24.0" />
+
+    <!-- 4. Vendor Driver Blobs (TheMuppets) -->
     <project name="proprietary_vendor_motorola_fogos" path="vendor/motorola/fogos" remote="themuppets" revision="lineage-24.0" />
     <project name="proprietary_vendor_motorola_sm6375-common" path="vendor/motorola/sm6375-common" remote="themuppets" revision="lineage-24.0" />
 </manifest>
