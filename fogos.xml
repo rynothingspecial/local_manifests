@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <!-- Sumber GitHub -->
-    <remote name="gh-cobra" fetch="https://github.com/cobra-anxiety" />
+    <remote name="gh-cobra" fetch="https://github.com/rynothingspecial" />
     <remote name="themuppets" fetch="https://github.com/TheMuppets" />
 
     <!-- Device Tree & Common Tree (Milik Anda) -->
