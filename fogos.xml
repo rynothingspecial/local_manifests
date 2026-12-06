@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <!-- ============================================== -->
-    <!--  Custom ROM Manifest for Moto G34 / G45 5G     -->
+    <!--  AOSPA (CLO) Local Manifest for Moto G34/G45   -->
     <!--  Device Codename: fogos                        -->
     <!--  Maintainer: rynothingspecial                  -->
     <!-- ============================================== -->
@@ -12,11 +12,11 @@
     <remote name="sedona" fetch="https://github.com/Motorola-Sedona61" />
     <remote name="themuppets" fetch="https://github.com/TheMuppets" />
 
-    <!-- 1. Device Tree Utama (Akun Anda - Membawa Nama Maintainer Anda) -->
-    <project name="android_device_motorola_fogos" path="device/motorola/fogos" remote="rynothingspecial" revision="lineage-24.0" />
+    <!-- 1. Device Tree Utama (Branch AOSPA milik Anda) -->
+    <project name="android_device_motorola_fogos" path="device/motorola/fogos" remote="rynothingspecial" revision="aospa" />
 
-    <!-- 2. Common Platform Tree (LineageOS) -->
-    <project name="android_device_motorola_sm6375-common" path="device/motorola/sm6375-common" remote="lineage" revision="lineage-24.0" />
+    <!-- 2. Motorola Hardware (MotoActions & SEPolicy Motorola) -->
+    <project name="android_hardware_motorola" path="hardware/motorola" remote="lineage" revision="lineage-24.0" />
 
     <!-- 3. Kernel Source (Motorola-Sedona61) -->
     <project name="kernel_motorola_sm6375-6.1" path="kernel/motorola/sm6375" remote="sedona" revision="lineage-24.0" />
