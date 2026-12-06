@@ -13,7 +13,7 @@
     <remote name="themuppets" fetch="https://github.com/TheMuppets" />
 
     <!-- 1. Device Tree Utama (Branch AOSPA milik Anda) -->
-    <project name="android_device_motorola_fogos" path="device/motorola/fogos" remote="rynothingspecial" revision="aospa" />
+    <project name="android_device_motorola_fogos_wip" path="device/motorola/fogos" remote="rynothingspecial" revision="aospa" />
 
     <!-- 2. Motorola Hardware (MotoActions & SEPolicy Motorola) -->
     <project name="android_hardware_motorola" path="hardware/motorola" remote="lineage" revision="lineage-24.0" />
